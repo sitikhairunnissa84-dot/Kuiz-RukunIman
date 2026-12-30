@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kuiz Rukun Iman Tahun 3</title>
+    <!-- Memuatkan Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Memuatkan Font Google: Fredoka (ceria & bulat) & Plus Jakarta Sans (mudah dibaca) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .font-fredoka {
+            font-family: 'Fredoka', sans-serif;
+        }
+        /* Animasi lembut apabila bertukar skrin */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(14px) scale(0.98);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+        .animate-fade-in {
+            animation: fadeInUp 0.35s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="min-h-screen bg-gradient-to-b from-[#EEF2FF] via-[#FFF7ED] to-[#ECFDF5] text-slate-800 flex items-center justify-center p-4 sm:p-6 relative overflow-x-hidden">
+
+    <!-- Elemen hiasan lembut latar belakang (Gaya Reka Bentuk B) -->
+    <div class="fixed -top-16 -right-16 w-64 h-64 bg-[#6938EF]/15 rounded-full blur-2xl pointer-events-none"></div>
+    <div class="fixed top-1/2 -left-20 w-60 h-60 bg-[#D9531E]/15 rounded-full blur-2xl pointer-events-none"></div>
+    <div class="fixed -bottom-16 right-1/4 w-56 h-56 bg-[#1570EF]/15 rounded-full blur-2xl pointer-events-none"></div>
+
+    <!-- Bekas Utama Aplikasi (Mesra Telefon & Tengah di Skrin Besar) -->
+    <main class="relative z-10 w-full max-w-md bg-white/80 backdrop-blur-md rounded-[2.25rem] shadow-2xl border-4 border-white p-6 sm:p-8">
+
+        <!-- =========================================
+             SKRIN 1: SKRIN UTAMA (GAYA REKA BENTUK B)
+             ========================================= -->
+        <section id="screen-start" class="animate-fade-in flex flex-col items-center text-center">
+            <!-- Lencana Atas -->
+            <span class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-white border-2 border-[#6938EF]/20 text-[#6938EF] text-xs sm:text-sm font-extrabold shadow-sm mb-5">
+                ✨ Edisi Murid Tahun 3
+            </span>
+
+            <!-- Ikon Bintang SVG Ceria -->
+            <div class="w-24 h-24 sm:w-28 sm:h-28 rounded-3xl bg-white shadow-lg border-4 border-[#1570EF]/15 flex items-center justify-center mb-6 rotate-3 hover:rotate-0 transition-transform duration-300">
+                <svg class="w-16 h-16 text-[#D9531E]" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M32 6L39.6 22.1L57.3 24.3L44.2 36.4L47.6 54L32 45.3L16.4 54L19.8 36.4L6.7 24.3L24.4 22.1L32 6Z" fill="#D9531E" stroke="#182230" stroke-width="3" stroke-linejoin="round"/>
+                    <circle cx="26" cy="30" r="2.5" fill="white"/>
+                    <circle cx="38" cy="30" r="2.5" fill="white"/>
+                    <path d="M27 36.5C28.5 38.5 35.5 38.5 37 36.5" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+                </svg>
+            </div>
+
+            <!-- Tajuk Utama (Lebih Besar mengikut permintaan) -->
+            <h1 class="font-fredoka text-4xl sm:text-5xl font-bold text-slate-900 leading-tight mb-3 tracking-tight">
+                Jom Main Kuiz<br>
+                <span class="text-[#2E7D32]">Rukun Iman!</span>
+            </h1>
+
+            <p class="text-sm sm:text-base text-slate-600 max-w-xs mb-6 leading-relaxed">
+                Ada <strong>5 soalan</strong> mudah dan seronok. Jawab satu persatu untuk kumpul markah penuh!
+            </p>
+
+            <!-- Senarai 3 Pil Ringkas -->
+            <div class="w-full space-y-2.5 mb-8 text-left">
+                <div class="flex items-center gap-3 bg-white rounded-2xl p-3 border border-slate-100 shadow-sm">
+                    <div class="w-8 h-8 rounded-xl bg-[#D9531E] text-white flex items-center justify-center font-extrabold text-sm shrink-0">1</div>
+                    <span class="text-xs sm:text-sm font-bold text-slate-800">Satu soalan pada satu masa</span>
+                </div>
+                <div class="flex items-center gap-3 bg-white rounded-2xl p-3 border border-slate-100 shadow-sm">
+                    <div class="w-8 h-8 rounded-xl bg-[#1570EF] text-white flex items-center justify-center font-extrabold text-sm shrink-0">2</div>
+                    <span class="text-xs sm:text-sm font-bold text-slate-800">Skor dipaparkan di akhir kuiz</span>
+                </div>
+                <div class="flex items-center gap-3 bg-white rounded-2xl p-3 border border-slate-100 shadow-sm">
+                    <div class="w-8 h-8 rounded-xl bg-[#2E7D32] text-white flex items-center justify-center font-extrabold text-sm shrink-0">3</div>
+                    <span class="text-xs sm:text-sm font-bold text-slate-800">Ucapan galakan menanti kamu!</span>
+                </div>
+            </div>
+
+            <!-- Butang Utama Mula Kuiz -->
+            <button id="btn-start" type="button" class="w-full py-4 px-6 rounded-full bg-gradient-to-r from-[#D9531E] via-[#6938EF] to-[#1570EF] text-white font-fredoka font-bold text-xl shadow-lg border-b-4 border-slate-900/20 hover:brightness-110 active:translate-y-0.5 active:border-b-2 transition-all cursor-pointer tracking-wide">
+                Mula kuiz
+            </button>
+        </section>
+
+        <!-- =========================================
+             SKRIN 2: SKRIN SOALAN (SATU SOALAN SATU MASA)
+             ========================================= -->
+        <section id="screen-quiz" class="hidden flex-col">
+            <!-- Bar Kemajuan & Nombor Soalan -->
+            <div class="flex items-center justify-between mb-3">
+                <span id="question-counter" class="inline-flex items-center px-3 py-1 rounded-full bg-[#6938EF]/10 text-[#6938EF] text-xs sm:text-sm font-extrabold">
+                    Soalan 1 / 5
+                </span>
+                <span id="score-badge" class="inline-flex items-center px-3 py-1 rounded-full bg-[#2E7D32]/10 text-[#2E7D32] text-xs sm:text-sm font-extrabold">
+                    Markah: 0
+                </span>
+            </div>
+
+            <!-- Garisan Bar Kemajuan -->
+            <div class="w-full h-3 bg-slate-200/80 rounded-full overflow-hidden mb-6">
+                <div id="progress-bar" class="h-full bg-gradient-to-r from-[#D9531E] via-[#6938EF] to-[#1570EF] rounded-full transition-all duration-500 ease-out" style="width: 20%;"></div>
+            </div>
+
+            <!-- Kad Soalan -->
+            <div class="bg-white rounded-3xl p-5 sm:p-6 shadow-sm border border-slate-100 mb-5">
+                <h2 id="question-text" class="font-fredoka text-xl sm:text-2xl font-bold text-slate-900 leading-snug">
+                    <!-- Teks soalan akan diisi oleh JavaScript -->
+                </h2>
+            </div>
+
+            <!-- Pilihan Jawapan -->
+            <div id="options-container" class="space-y-3 mb-5">
+                <!-- Butang pilihan akan dijana oleh JavaScript -->
+            </div>
+
+            <!-- Kotak Maklum Balas Ringkas (Dipaparkan selepas memilih jawapan) -->
+            <div id="feedback-box" class="hidden rounded-2xl p-3.5 text-sm font-bold text-center mb-5 transition-all">
+                <!-- Mesej maklum balas -->
+            </div>
+
+            <!-- Butang Seterusnya -->
+            <button id="btn-next" type="button" class="hidden w-full py-3.5 px-6 rounded-full bg-gradient-to-r from-[#1570EF] to-[#6938EF] text-white font-fredoka font-bold text-lg shadow-md border-b-4 border-slate-900/20 hover:brightness-110 active:translate-y-0.5 transition-all cursor-pointer">
+                Soalan Seterusnya →
+            </button>
+        </section>
+
+        <!-- =========================================
+             SKRIN 3: SKRIN KEPUTUSAN & UCAPAN GALAKAN
+             ========================================= -->
+        <section id="screen-result" class="hidden flex-col items-center text-center">
+            <span class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-white border-2 border-[#2E7D32]/20 text-[#2E7D32] text-xs sm:text-sm font-extrabold shadow-sm mb-5">
+                🎉 Kuiz Tamat!
+            </span>
+
+            <!-- Lencana Markah Bulat -->
+            <div class="w-32 h-32 rounded-full bg-white shadow-xl border-4 border-[#6938EF]/20 flex flex-col items-center justify-center mb-5">
+                <span class="text-xs font-bold text-slate-500 uppercase tracking-wider">Markah Kamu</span>
+                <span id="final-score" class="font-fredoka text-4xl font-bold text-[#6938EF]">5/5</span>
+            </div>
+
+            <!-- Tajuk & Ucapan Galakan -->
+            <h2 id="result-title" class="font-fredoka text-3xl sm:text-4xl font-bold text-slate-900 mb-2">
+                Tahniah, Hebat!
+            </h2>
+            <p id="result-message" class="text-sm sm:text-base text-slate-600 max-w-xs mb-8 leading-relaxed bg-white/90 rounded-2xl p-4 border border-slate-100 shadow-sm">
+                <!-- Ucapan galakan dijana mengikut markah -->
+            </p>
+
+            <!-- Butang Tindakan -->
+            <div class="w-full space-y-3">
+                <button id="btn-retry" type="button" class="w-full py-4 px-6 rounded-full bg-gradient-to-r from-[#D9531E] via-[#6938EF] to-[#1570EF] text-white font-fredoka font-bold text-lg shadow-lg border-b-4 border-slate-900/20 hover:brightness-110 active:translate-y-0.5 transition-all cursor-pointer">
+                    Cuba Lagi 🔄
+                </button>
+                <button id="btn-home" type="button" class="w-full py-3.5 px-6 rounded-full bg-white text-slate-700 font-fredoka font-bold text-base shadow-sm border-2 border-slate-200 hover:bg-slate-50 active:translate-y-0.5 transition-all cursor-pointer">
+                    Kembali ke Utama
+                </button>
+            </div>
+        </section>
+
+    </main>
+
+    <script>
+        // Data 5 Soalan Kuiz Rukun Iman (Sesuai untuk Murid Tahun 3)
+        const questions = [
+            {
+                question: "Berapakah bilangan Rukun Iman dalam Islam?",
+                options: ["4 perkara", "5 perkara", "6 perkara", "7 perkara"],
+                correctIndex: 2,
+                explanation: "Betul! Rukun Iman ada 6 perkara yang wajib kita percayai."
+            },
+            {
+                question: "Apakah Rukun Iman yang pertama?",
+                options: [
+                    "Beriman kepada Malaikat",
+                    "Beriman kepada Allah",
+                    "Beriman kepada Rasul",
+                    "Beriman kepada Kitab"
+                ],
+                correctIndex: 1,
+                explanation: "Syabas! Rukun Iman pertama ialah beriman kepada Allah SWT."
+            },
+            {
+                question: "Siapakah malaikat yang bertugas menyampaikan wahyu kepada para Rasul?",
+                options: [
+                    "Malaikat Jibril",
+                    "Malaikat Mikail",
+                    "Malaikat Israfil",
+                    "Malaikat Ridhwan"
+                ],
+                correctIndex: 0,
+                explanation: "Tepat sekali! Malaikat Jibril bertugas menyampaikan wahyu."
+            },
+            {
+                question: "Kitab suci Al-Quran diturunkan kepada Nabi mana?",
+                options: [
+                    "Nabi Musa AS",
+                    "Nabi Isa AS",
+                    "Nabi Daud AS",
+                    "Nabi Muhammad SAW"
+                ],
+                correctIndex: 3,
+                explanation: "Hebat! Al-Quran diturunkan kepada Nabi Muhammad SAW."
+            },
+            {
+                question: "Apakah Rukun Iman yang ke-6?",
+                options: [
+                    "Beriman kepada Hari Kiamat",
+                    "Beriman kepada Qada' dan Qadar",
+                    "Beriman kepada Kitab",
+                    "Beriman kepada Malaikat"
+                ],
+                correctIndex: 1,
+                explanation: "Pandai! Rukun Iman keenam ialah beriman kepada Qada' dan Qadar."
+            }
+        ];
+
+        // Elemen DOM
+        const screenStart = document.getElementById('screen-start');
+        const screenQuiz = document.getElementById('screen-quiz');
+        const screenResult = document.getElementById('screen-result');
+
+        const btnStart = document.getElementById('btn-start');
+        const btnNext = document.getElementById('btn-next');
+        const btnRetry = document.getElementById('btn-retry');
+        const btnHome = document.getElementById('btn-home');
+
+        const questionCounter = document.getElementById('question-counter');
+        const scoreBadge = document.getElementById('score-badge');
+        const progressBar = document.getElementById('progress-bar');
+        const questionText = document.getElementById('question-text');
+        const optionsContainer = document.getElementById('options-container');
+        const feedbackBox = document.getElementById('feedback-box');
+
+        const finalScore = document.getElementById('final-score');
+        const resultTitle = document.getElementById('result-title');
+        const resultMessage = document.getElementById('result-message');
+
+        // Keadaan (State) Kuiz
+        let currentQuestionIndex = 0;
+        let score = 0;
+        let answered = false;
+
+        // Label huruf pilihan
+        const optionLabels = ['A', 'B', 'C', 'D'];
+        const labelColors = ['bg-[#D9531E]', 'bg-[#6938EF]', 'bg-[#1570EF]', 'bg-[#2E7D32]'];
+
+        // Fungsi untuk menukar skrin yang aktif
+        function showScreen(screenToShow) {
+            [screenStart, screenQuiz, screenResult].forEach(screen => {
+                screen.classList.add('hidden');
+                screen.classList.remove('flex', 'animate-fade-in');
+            });
+            screenToShow.classList.remove('hidden');
+            screenToShow.classList.add('flex', 'animate-fade-in');
+        }
+
+        // Memulakan kuiz
+        function startQuiz() {
+            currentQuestionIndex = 0;
+            score = 0;
+            answered = false;
+            showScreen(screenQuiz);
+            loadQuestion();
+        }
+
+        // Memaparkan soalan semasa
+        function loadQuestion() {
+            answered = false;
+            const current = questions[currentQuestionIndex];
+
+            // Kemas kini kaunter, markah dan bar kemajuan
+            questionCounter.textContent = `Soalan ${currentQuestionIndex + 1} / ${questions.length}`;
+            scoreBadge.textContent = `Markah: ${score}`;
+            const progressPercent = ((currentQuestionIndex + 1) / questions.length) * 100;
+            progressBar.style.width = `${progressPercent}%`;
+
+            // Kemas kini teks soalan
+            questionText.textContent = current.question;
+
+            // Sembunyikan maklum balas dan butang seterusnya
+            feedbackBox.classList.add('hidden');
+            btnNext.classList.add('hidden');
+
+            // Kosongkan dan jana pilihan jawapan
+            optionsContainer.innerHTML = '';
+            current.options.forEach((optionText, index) => {
+                const button = document.createElement('button');
+                button.type = 'button';
+                button.className = 'w-full flex items-center gap-3.5 text-left bg-white p-3.5 sm:p-4 rounded-2xl border-2 border-slate-100 shadow-sm hover:border-[#6938EF]/50 hover:bg-indigo-50/40 active:scale-[0.99] transition-all cursor-pointer';
+                button.innerHTML = `
+                    <span class="w-9 h-9 rounded-xl ${labelColors[index]} text-white font-fredoka font-bold text-base flex items-center justify-center shrink-0">
+                        ${optionLabels[index]}
+                    </span>
+                    <span class="text-sm sm:text-base font-bold text-slate-800 leading-snug">
+                        ${optionText}
+                    </span>
+                `;
+                button.addEventListener('click', () => selectOption(index, button));
+                optionsContainer.appendChild(button);
+            });
+        }
+
+        // Mengendalikan pilihan jawapan oleh murid
+        function selectOption(selectedIndex, selectedButton) {
+            if (answered) return;
+            answered = true;
+
+            const current = questions[currentQuestionIndex];
+            const allButtons = optionsContainer.querySelectorAll('button');
+            const isCorrect = selectedIndex === current.correctIndex;
+
+            // Nyahaktifkan semua butang selepas dipilih
+            allButtons.forEach((btn, idx) => {
+                btn.disabled = true;
+                btn.classList.remove('cursor-pointer', 'hover:border-[#6938EF]/50', 'hover:bg-indigo-50/40');
+                btn.classList.add('cursor-default');
+
+                if (idx === current.correctIndex) {
+                    // Tandakan jawapan yang betul dengan warna hijau
+                    btn.classList.remove('border-slate-100', 'bg-white');
+                    btn.classList.add('border-[#2E7D32]', 'bg-[#ECFDF5]');
+                } else if (idx === selectedIndex && !isCorrect) {
+                    // Tandakan jawapan salah yang dipilih dengan warna merah/oren
+                    btn.classList.remove('border-slate-100', 'bg-white');
+                    btn.classList.add('border-[#D9531E]', 'bg-[#FFF7ED]');
+                } else {
+                    btn.classList.add('opacity-55');
+                }
+            });
+
+            // Kemas kini markah & kotak maklum balas
+            feedbackBox.classList.remove('hidden', 'bg-[#ECFDF5]', 'text-[#2E7D32]', 'border-[#2E7D32]/30', 'bg-[#FFF7ED]', 'text-[#D9531E]', 'border-[#D9531E]/30');
+            if (isCorrect) {
+                score++;
+                scoreBadge.textContent = `Markah: ${score}`;
+                feedbackBox.classList.add('bg-[#ECFDF5]', 'text-[#2E7D32]', 'border', 'border-[#2E7D32]/30');
+                feedbackBox.textContent = `🌟 ${current.explanation}`;
+            } else {
+                feedbackBox.classList.add('bg-[#FFF7ED]', 'text-[#D9531E]', 'border', 'border-[#D9531E]/30');
+                feedbackBox.textContent = `💡 Kurang tepat. Jawapan betul ialah: ${current.options[current.correctIndex]}`;
+            }
+
+            // Tukar teks butang jika ini soalan terakhir
+            if (currentQuestionIndex === questions.length - 1) {
+                btnNext.textContent = 'Lihat Markah 🎉';
+            } else {
+                btnNext.textContent = 'Soalan Seterusnya →';
+            }
+            btnNext.classList.remove('hidden');
+        }
+
+        // Bergerak ke soalan seterusnya atau paparkan keputusan
+        function handleNext() {
+            if (currentQuestionIndex < questions.length - 1) {
+                currentQuestionIndex++;
+                loadQuestion();
+            } else {
+                showResult();
+            }
+        }
+
+        // Memaparkan skrin keputusan dan ucapan galakan
+        function showResult() {
+            finalScore.textContent = `${score}/${questions.length}`;
+
+            if (score === questions.length) {
+                resultTitle.textContent = "Tahniah, Sempurna! 🌟";
+                resultMessage.textContent = "Masya-Allah, hebatnya kamu! Semua soalan dijawab dengan betul. Teruskan semangat belajar Rukun Iman!";
+            } else if (score >= 4) {
+                resultTitle.textContent = "Syabas, Bagus Sekali! 👏";
+                resultMessage.textContent = "Hampir dapat markah penuh! Kamu sudah faham dengan sangat baik. Cuba lagi untuk dapat 5/5!";
+            } else if (score >= 2) {
+                resultTitle.textContent = "Usaha Yang Baik! 💪";
+                resultMessage.textContent = "Teruskan berusaha dan jangan putus asa. Ulang kaji sedikit lagi, pasti kamu boleh dapat lebih tinggi!";
+            } else {
+                resultTitle.textContent = "Jangan Putus Asa! ✨";
+                resultMessage.textContent = "Setiap permulaan adalah langkah untuk belajar. Cuba main sekali lagi supaya kamu lebih ingat Rukun Iman!";
+            }
+
+            showScreen(screenResult);
+        }
+
+        // Pendengar acara (Event Listeners) untuk semua butang
+        btnStart.addEventListener('click', startQuiz);
+        btnNext.addEventListener('click', handleNext);
+        btnRetry.addEventListener('click', startQuiz);
+        btnHome.addEventListener('click', () => showScreen(screenStart));
+    </script>
+</body>
+</html>
